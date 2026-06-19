@@ -12,8 +12,17 @@ app.use(express.json());
 // });
 
 app.get("/", (req, res) => {
-  res.send("hello there!");
+  res.send("home");
 });
+
+app.get("/about", (req, res) => {
+  res.send("about me");
+});
+
+app.get("/contact", (req, res) => {
+  res.send("contact me");
+});
+
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}...`);
