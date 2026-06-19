@@ -7,8 +7,12 @@ const PORT = 3000;
 app.use(cors());
 app.use(express.json());
 
-app.get("/api/message", (req, res) => {
-  res.json({ text: "Hello from the Express Backend" });
+// app.get("/api/message", (req, res) => {
+//   res.json({ text: "Hello from the Express Backend" });
+// });
+
+app.get("/", (req, res) => {
+  res.send("hello there!");
 });
 
 app.listen(PORT, () => {
